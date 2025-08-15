@@ -1,0 +1,22 @@
+.errorBox_flow {
+    position: fixed;
+    top: 1em;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.errorBox {
+    background-color: #dc7777;
+    color: black;
+    border: #b74949 solid 2px;
+    padding: 0.2em 0.6em;
+    border-radius: 0.5em;
+    margin-bottom: 1em;
+    font-size: 0.7rem;
+    box-shadow: 1px 1px 5px var(--bg-color-black);
+    min-width: 0;
+    width: fit-content;
+}

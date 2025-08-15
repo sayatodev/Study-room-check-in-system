@@ -1,0 +1,1 @@
+cd backend & start .\\yarn dev & cd ../frontend & start .\\yarn dev

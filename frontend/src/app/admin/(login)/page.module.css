@@ -1,0 +1,70 @@
+.main {
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg-color-gray-secondary);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: var(--bg-color-gray-primary);
+    padding: 1em 1.5em;
+    margin: auto auto;
+    border-radius: 1.5em;
+    color: var(--fg-color-primary);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header {
+    margin: 0.5em 0 0.5em 0;
+    font-size: 0.8em;
+}
+
+.heading {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+.inputLabel {
+    width: 100%;
+    text-align: center;
+    margin: 1em auto 0.5em auto;
+}
+
+.input {
+    width: 15em;
+    max-width: 80vw;
+    line-height: 1.5;
+    font-size: 1em;
+    border-radius: 1em;
+    padding: 0.5em;
+    background-color: var(--bg-color-gray-primary);
+    border: 1px solid var(--fg-color-primary);
+    display: block;
+}
+
+.submitBtn {
+    margin: 1em auto 0.5em;
+    padding: 0.2em 1em;
+    display: block;
+
+    border: 2px solid var(--fg-color-secondary);
+    border-radius: 1.2em;
+    background: var(--fg-color-primary);
+    color: var(--bg-color-gray-primary);
+    box-shadow: 1px 1px 1px var(--fg-color-secondary);
+
+    line-height: 1.5;
+    font-size: 1em;
+}
+
+.submitBtn:hover {
+    background: var(--fg-color-secondary);
+    border-color: var(--fg-color-primary);
+}

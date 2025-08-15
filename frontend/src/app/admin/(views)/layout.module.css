@@ -1,0 +1,43 @@
+.layout {
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg-color-gray-primary);
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 2.25em 1fr;
+    grid-template-areas: "header" "main";
+}
+
+.header {
+    grid-area: header;
+    background-color: var(--bg-color-black);
+    box-shadow: 2px 2px 2px var(--bg-color-gray-secondary);
+    display: flex;
+    align-items: center;
+
+    & .title {
+        padding-left: 1em;
+    }
+}
+
+.main {
+    overflow: auto;
+    grid-area: main;
+    display: grid;
+    grid-template-columns: [sidebar] 10em [workspace] 1fr;
+}
+
+.workspace {
+    grid-column: workspace;
+    grid-row: 1 / 2;
+    padding: 1em;
+    display: flex;
+    width: 100%;
+    min-height: 0;
+    max-height: 100%;
+    height: fit-content;
+    flex-wrap: wrap;
+    overflow: auto;
+}

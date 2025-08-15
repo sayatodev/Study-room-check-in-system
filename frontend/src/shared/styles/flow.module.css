@@ -1,0 +1,32 @@
+.normal,
+.center {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.center {
+    align-items: center;
+}
+
+.container {
+    background-color: var(--bg-color-primary);
+    padding: 0.5em;
+    margin: 0.4em 1em;
+    border-radius: 1.5em;
+    color: var(--fg-color-primary);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container:first-child {
+    margin-top: 1em;
+}
+.container:last-child {
+    margin-bottom: 1em;
+}

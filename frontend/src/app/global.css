@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css");
+
+:root {
+    --bg-color-secondary: #212b3c;
+    --bg-color-primary: #2c3a51;
+    --bg-color-gray-secondary: #252525;
+    --bg-color-gray-primary: #363636;
+    --bg-color-gray-lighter: #4c4e52;
+    --bg-color-black: #1b1b1b;
+    --fg-color-primary: #c1c1c1;
+    --fg-color-secondary: #aaaaaa;
+    --accent-color-primary: #a7d6ff;
+}
+
+html {
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    overflow: hidden;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color-secondary);
+}
+
+@media only screen and (min-width: 1200px) {
+    html {
+        font-size: 1.75rem;
+    }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    padding: 0;
+    margin: 0;
+}
+
+[data-bs-theme="cobalt"] {
+    --bs-body-bg: #212b3c;
+
+    & .pagination {
+        --bs-pagination-active-bg: #4a8dbc;
+        --bs-pagination-active-border-color: #5c7e92;
+        --bs-pagination-color: #95d2f5;
+    }
+}

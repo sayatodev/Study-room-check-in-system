@@ -1,0 +1,64 @@
+w.titleContainer {
+    flex: 1;
+}
+
+.mainContainer {
+    flex: 5;
+}
+
+.title {
+    font-size: 1.4em;
+    font-weight: normal;
+}
+
+.readerMain {
+    font-size: 1.25em;
+    height: 10em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.supplementary {
+    font-size: 0.85em;
+    color: var(--fg-color-secondary);
+    margin-top: 1em;
+}
+
+.iconTextWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.iconTextWrapper *:not(:first-child) {
+    padding-left: 0.3em;
+}
+
+.message {
+    font-size: 1.25em;
+    color: white;
+}
+
+.message__info {
+    color: white;
+}
+
+.message__warn {
+    color: #eadc96;
+}
+
+.message__error {
+    color: #dc7777;
+}
+
+.message__success {
+    color: #a9cca8;
+}
+
+.messageSupplement {
+    color: var(--fg-color-primary);
+    font-size: 0.9em;
+}

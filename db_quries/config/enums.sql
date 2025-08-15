@@ -1,0 +1,3 @@
+-- CREATE TYPE record_op AS ENUM ('IN', 'OUT', 'MAN_IN', 'MAN_OUT', 'NO_OP');
+-- CREATE TYPE user_status AS ENUM ('ACTIVE', 'INACTIVE', 'NULL');
+-- CREATE TYPE audit_log_op AS ENUM ('AUTHORIZE_DEVICE', 'ADMIN_LOGIN', 'ADMIN_LOGOUT', 'OTHER');

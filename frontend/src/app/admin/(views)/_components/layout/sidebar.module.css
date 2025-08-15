@@ -1,0 +1,29 @@
+.sidebar {
+    grid-column: sidebar;
+    grid-row: 1 / 2;
+    background-color: var(--bg-color-gray-secondary);
+    height: 100%;
+    box-shadow: 2px 2px 2px var(--bg-color-gray-secondary);
+    font-size: 1rem;
+
+    & .item {
+        padding: 0.25em 1em;
+        cursor: pointer;
+    }
+
+    & .active {
+        padding: 0.5em 1em;
+        color: var(--accent-color-primary);
+        background-color: var(--bg-color-gray-primary);
+        box-shadow: 2px 2px 7px var(--bg-color-gray-secondary);
+    }
+
+    & .item:hover {
+        background-color: var(--bg-color-gray-primary);
+    }
+
+    & a {
+        color: inherit;
+        text-decoration: none;
+    }
+}

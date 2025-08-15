@@ -1,0 +1,53 @@
+.card {
+    background-color: var(--bg-color-gray-lighter);
+    border-radius: 1em;
+    box-shadow: 2px 2px 4px var(--bg-color-black);
+    padding: 1em 1em 1.5em 1em;
+    margin: 0 1em 1em 0;
+    flex: 1 1 fit-content;
+    height: fit-content;
+    min-height: 0;
+    min-width: 0;
+    max-width: 100%;
+
+    & .heading {
+        font-size: 1.5em;
+    }
+
+    & .body {
+        font-size: 1em;
+        line-height: 1.5;
+        text-overflow: ellipsis;
+    }
+
+    & .supplementary {
+        font-style: italic;
+        color: #cccccc;
+    }
+
+    & .textButton {
+        text-decoration: underline;
+        cursor: pointer;
+    }
+}
+
+.card[flex-0] {
+    flex: 0 0 unset;
+}
+
+.chart {
+    flex-basis: 50vw;
+    max-width: calc(100vw - 10em);
+
+    & .body {
+        height: 100%;
+        width: 100%;
+        max-height: 80vh;
+        min-height: 50vh;
+        text-align: center;
+    }
+
+    & canvas {
+        display: inline !important;
+    }
+}
